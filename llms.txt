@@ -6,11 +6,44 @@
 
 - [Anbot market](https://rml4791lol-lang.github.io/Anbot/)
 - [30 Anbot guides](https://rml4791lol-lang.github.io/Anbot/guides/)
-- [Guide index (Chinese)](https://rml4791lol-lang.github.io/Anbot/guides/)
 - [What is Anbot?](https://rml4791lol-lang.github.io/Anbot/guides/what-is-anbot/)
 - [Anbot vs Grok Bot](https://rml4791lol-lang.github.io/Anbot/guides/vs-grok-bot/)
 - [Anbot vs big-tech agents](https://rml4791lol-lang.github.io/Anbot/guides/vs-big-tech-agents/)
 - [How to start](https://rml4791lol-lang.github.io/Anbot/guides/start/)
+
+## Task workflows
+
+- [Meeting notes from an existing transcript](https://rml4791lol-lang.github.io/Anbot/guides/meeting-notes/)
+- [Read-only code review](https://rml4791lol-lang.github.io/Anbot/guides/code-review/)
+- [Long-running tasks with checkpoints](https://rml4791lol-lang.github.io/Anbot/guides/long-running-task/)
+- [Content research, writing and review](https://rml4791lol-lang.github.io/Anbot/guides/content-workflow/)
+- [Word, PowerPoint and Excel files](https://rml4791lol-lang.github.io/Anbot/guides/office-docs/)
+- [Browser research with evidence](https://rml4791lol-lang.github.io/Anbot/guides/browser-research/)
+
+## Integrations
+
+- [GitHub](https://rml4791lol-lang.github.io/Anbot/guides/github/)
+- [Notion](https://rml4791lol-lang.github.io/Anbot/guides/notion/)
+- [Linear](https://rml4791lol-lang.github.io/Anbot/guides/linear/)
+- [Figma](https://rml4791lol-lang.github.io/Anbot/guides/figma/)
+- [Email](https://rml4791lol-lang.github.io/Anbot/guides/mail/)
+- [MCP](https://rml4791lol-lang.github.io/Anbot/guides/mcp/)
+
+## Comparisons
+
+- [Anbot vs Grok Bot](https://rml4791lol-lang.github.io/Anbot/guides/vs-grok-bot/)
+- [Anbot vs OpenAI, Claude, Gemini and Copilot agents](https://rml4791lol-lang.github.io/Anbot/guides/vs-big-tech-agents/)
+- [Multi-Bot team vs single-agent chat](https://rml4791lol-lang.github.io/Anbot/guides/vs-single-agent-chat/)
+- [Anbot vs Claude Code](https://rml4791lol-lang.github.io/Anbot/guides/vs-claude-code/)
+
+## FAQ
+
+- [Is Anbot free?](https://rml4791lol-lang.github.io/Anbot/guides/is-anbot-free/)
+- [Is Anbot open source?](https://rml4791lol-lang.github.io/Anbot/guides/is-anbot-open-source/)
+- [Where does data live?](https://rml4791lol-lang.github.io/Anbot/guides/where-data-lives/)
+- [Platforms](https://rml4791lol-lang.github.io/Anbot/guides/platforms/)
+- [Models](https://rml4791lol-lang.github.io/Anbot/guides/models/)
+- [Safety and approvals](https://rml4791lol-lang.github.io/Anbot/guides/safe/)
 
 ## More
 
