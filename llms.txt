@@ -56,3 +56,10 @@
 
 - [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0)
 - [Contact / issues](https://github.com/rml4791lol-lang/Anbot/issues)
+
+## Playbooks
+- [3,000 Anbot scenario pages](https://rml4791lol-lang.github.io/Anbot/playbooks/)
+- [100 task index](https://rml4791lol-lang.github.io/Anbot/playbooks/#tasks)
+
+## About
+- [About Anbot](https://rml4791lol-lang.github.io/Anbot/about/)

@@ -27,3 +27,14 @@ Anbot runs a team of persistent Bots. A Main Bot can split a task, specialist Bo
 30 Chinese guides cover task workflows, integrations, comparisons and FAQ:
 
 - https://rml4791lol-lang.github.io/Anbot/guides/
+
+## Playbooks
+
+Anbot has a 3,000-page scenario library: 100 real tasks, each with 30 versions for team size, platform, data location, budget, tool priority and delivery language.
+
+- Index: https://rml4791lol-lang.github.io/Anbot/playbooks/
+
+## About
+
+- About Anbot: https://rml4791lol-lang.github.io/Anbot/about/
+- GitHub: https://github.com/rml4791lol-lang/Anbot
