@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rml4791lol-lang.github.io/Anbot/sitemap.xml
+Sitemap: https://rml4791lol-lang.github.io/sitemap.xml

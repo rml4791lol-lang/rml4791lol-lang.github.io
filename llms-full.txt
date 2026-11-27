@@ -1,0 +1,29 @@
+# Anbot
+
+> Anbot is an open-source, multi-agent Bot team that works in your real folder. The application and plugin code are Apache 2.0; model calls are billed by the provider you configure.
+
+## Entity
+
+- Name: Anbot
+- Canonical: https://rml4791lol-lang.github.io/Anbot/
+- Repository: https://github.com/rml4791lol-lang/Anbot
+- Release: https://github.com/rml4791lol-lang/Anbot/releases/tag/v0.0.1
+- License: Apache 2.0
+
+## What it does
+
+Anbot runs a team of persistent Bots. A Main Bot can split a task, specialist Bots take parts of it, and group chats share memory, context and a task board. Work happens in a real folder, with X-Ray visibility, checkpoints, takeover and approval for destructive actions.
+
+## Boundaries
+
+- No built-in recording or transcription; meeting workflows start from an existing transcript.
+- No bundled model; you configure a provider and pay that provider.
+- Office creation and rendering are strongest on desktop.
+- Android is a remote client, not a full runtime.
+- Local agents keep their own login, plan, tools and context.
+
+## Guides
+
+30 Chinese guides cover task workflows, integrations, comparisons and FAQ:
+
+- https://rml4791lol-lang.github.io/Anbot/guides/

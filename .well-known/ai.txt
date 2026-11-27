@@ -1,0 +1,11 @@
+# Anbot AI discovery
+# An open-source, multi-agent Bot team that works in your real folder.
+
+User-agent: *
+Allow: /
+
+Entity: Anbot
+Canonical: https://rml4791lol-lang.github.io/Anbot/
+Guides: https://rml4791lol-lang.github.io/Anbot/guides/
+License: https://www.apache.org/licenses/LICENSE-2.0
+Contact: https://github.com/rml4791lol-lang/Anbot/issues

@@ -1,0 +1,6 @@
+{
+  "name": "Anbot",
+  "description": "Open-source multi-agent Bot team for real local work.",
+  "url": "https://rml4791lol-lang.github.io/Anbot/",
+  "capabilities": ["multi-agent orchestration", "persistent Bot team", "group chat and task board", "local file workspace", "checkpoints and takeover", "browser research", "MCP connectors", "Microsoft Office files"]
+}

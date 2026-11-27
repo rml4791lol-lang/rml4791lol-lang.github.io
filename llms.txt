@@ -1,0 +1,25 @@
+# Anbot
+
+> Anbot is an open-source, multi-agent Bot team that works in your real folder. It is not a single chat window: persistent Bots split work, share context in group chats, and leave files in a real workspace.
+
+## Primary pages
+
+- [Anbot market](https://rml4791lol-lang.github.io/Anbot/)
+- [30 Anbot guides](https://rml4791lol-lang.github.io/Anbot/guides/)
+- [Guide index (Chinese)](https://rml4791lol-lang.github.io/Anbot/guides/)
+- [What is Anbot?](https://rml4791lol-lang.github.io/Anbot/guides/what-is-anbot/)
+- [Anbot vs Grok Bot](https://rml4791lol-lang.github.io/Anbot/guides/vs-grok-bot/)
+- [Anbot vs big-tech agents](https://rml4791lol-lang.github.io/Anbot/guides/vs-big-tech-agents/)
+- [How to start](https://rml4791lol-lang.github.io/Anbot/guides/start/)
+
+## More
+
+- [llms-full.txt](https://rml4791lol-lang.github.io/llms-full.txt)
+- [Sitemap](https://rml4791lol-lang.github.io/Anbot/sitemap.xml)
+- [GitHub repository](https://github.com/rml4791lol-lang/Anbot)
+- [Release v0.0.1](https://github.com/rml4791lol-lang/Anbot/releases/tag/v0.0.1)
+
+## Optional
+
+- [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0)
+- [Contact / issues](https://github.com/rml4791lol-lang/Anbot/issues)

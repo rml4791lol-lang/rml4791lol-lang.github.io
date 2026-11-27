@@ -1,0 +1,8 @@
+{
+  "name": "Anbot",
+  "description": "Anbot is an open-source, multi-agent Bot team that works in your real folder.",
+  "url": "https://rml4791lol-lang.github.io/Anbot/",
+  "license": "Apache-2.0",
+  "sameAs": ["https://github.com/rml4791lol-lang/Anbot"],
+  "capabilities": ["multi-agent Bot team", "local workspace", "persistent Bots", "group chat", "checkpoints", "takeover", "local agents", "MCP", "Office files"]
+}

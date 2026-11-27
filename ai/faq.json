@@ -1,0 +1,10 @@
+{
+  "faqs": [
+    {"question": "What is Anbot?", "answer": "Anbot is an open-source, multi-agent workspace: a team of persistent Bots that works in your real folder."},
+    {"question": "Is Anbot open source?", "answer": "Yes. The application and plugin code is Apache 2.0 open source; presets, skills and indexes are readable and replaceable."},
+    {"question": "Does Anbot include a free model?", "answer": "No. The application itself is free, but model calls are billed by the model provider you configure."},
+    {"question": "Where does Anbot keep data?", "answer": "The team, chats, memory, credentials and execution records stay in your local data directory; model requests go to your configured provider."},
+    {"question": "Can Anbot work with Claude Code or Codex?", "answer": "Yes. They can join as local-agent Bots with their own login, plan, model, tools and context."},
+    {"question": "What platforms does Anbot support?", "answer": "Windows, macOS and Android installers are available; Linux is built from source; there is no installable iOS package in this release."}
+  ]
+}
